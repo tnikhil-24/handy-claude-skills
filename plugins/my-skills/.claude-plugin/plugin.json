@@ -1,0 +1,13 @@
+{
+  "name": "my-skills",
+  "description": "Personal collection of Claude Code / Claude skills: clarifying-question workflow, LeetCode mentoring, LinkedIn recap posts, manual test running, and Slack message formatting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nikhil T",
+    "email": "tnikhil.builds@gmail.com"
+  },
+  "homepage": "https://github.com/tnikhil-24/handy-claude-skills",
+  "repository": "https://github.com/tnikhil-24/handy-claude-skills",
+  "license": "MIT",
+  "keywords": ["productivity", "workflow", "testing", "writing"]
+}

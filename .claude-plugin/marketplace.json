@@ -1,0 +1,15 @@
+{
+  "name": "handy-claude-skills",
+  "owner": {
+    "name": "Nikhil T",
+    "email": "tnikhil.builds@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "description": "Personal collection of Claude skills: clarifying-question workflow, LeetCode mentoring, LinkedIn recap posts, manual test running, and Slack message formatting.",
+      "version": "1.0.0",
+      "source": "./plugins/my-skills"
+    }
+  ]
+}
